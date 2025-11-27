@@ -1,0 +1,25 @@
+# Node / frontend build artifacts
+node_modules/
+dist/
+*.log
+npm-debug.log*
+
+# Env files and secrets
+.env
+.env.local
+backend/.env
+frontend/.env
+
+# Editor/OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Docker
+**/node_modules
+**/npm-debug.log
+**/.npmrc
+
+# Lock files remain (package-lock.json) to pin deps
